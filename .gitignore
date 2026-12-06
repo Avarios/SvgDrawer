@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.deps/
+.oda/
+oda-converter.msi
+build/
+.build/
+dist/
+dist-update/
+*.spec
